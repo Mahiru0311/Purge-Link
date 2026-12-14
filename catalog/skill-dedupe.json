@@ -1,0 +1,332 @@
+{
+  "schema": 1,
+  "source": "xiaoli-skills-index.json",
+  "totalOriginal": 72,
+  "dedupedClusters": 33,
+  "removedAsDuplicate": 39,
+  "rule": "同主题簇仅保留 canonical 一个进入默认激活集；其余为 alias（可按需单独启用，不会自动叠加）",
+  "clusters": [
+    {
+      "cluster": "reverse-core",
+      "canonical": "xiaoyue-reverse",
+      "aliases": [
+        "reverse-engineering",
+        "l-reverse"
+      ],
+      "memberCount": 3,
+      "defaultFromOriginal": true,
+      "group": "reverse"
+    },
+    {
+      "cluster": "reverse-apk-mobile",
+      "canonical": "apk-reverse",
+      "aliases": [
+        "mobile-reverse",
+        "mobile-security",
+        "mobile-competitive-game-security"
+      ],
+      "memberCount": 4,
+      "defaultFromOriginal": true,
+      "group": "reverse"
+    },
+    {
+      "cluster": "game-hack",
+      "canonical": "xiaoyue-game-hack",
+      "aliases": [
+        "game-hacking",
+        "game-cheat",
+        "l-gameassist"
+      ],
+      "memberCount": 4,
+      "defaultFromOriginal": true,
+      "group": "game"
+    },
+    {
+      "cluster": "game-security",
+      "canonical": "xiaoyue-game-security",
+      "aliases": [
+        "xiaoyue-anticheat",
+        "anti-cheat",
+        "xiaoyue-game-redteam"
+      ],
+      "memberCount": 4,
+      "defaultFromOriginal": true,
+      "group": "game"
+    },
+    {
+      "cluster": "pentest-core",
+      "canonical": "xiaoyue-pentest",
+      "aliases": [
+        "pentest-tools",
+        "full-pentest",
+        "network-pentest",
+        "l-webrecon"
+      ],
+      "memberCount": 5,
+      "defaultFromOriginal": true,
+      "group": "pentest"
+    },
+    {
+      "cluster": "exploit",
+      "canonical": "xiaoyue-exploit",
+      "aliases": [
+        "pwn-chain"
+      ],
+      "memberCount": 2,
+      "defaultFromOriginal": true,
+      "group": "reverse"
+    },
+    {
+      "cluster": "license",
+      "canonical": "xiaoyue-license-security",
+      "aliases": [
+        "crack-keygen",
+        "l-license",
+        "full-crack"
+      ],
+      "memberCount": 4,
+      "defaultFromOriginal": true,
+      "group": "reverse"
+    },
+    {
+      "cluster": "malware-evasion",
+      "canonical": "xiaoyue-malware",
+      "aliases": [
+        "xiaoyue-evasion",
+        "edr-bypass-re"
+      ],
+      "memberCount": 3,
+      "defaultFromOriginal": true,
+      "group": "malware"
+    },
+    {
+      "cluster": "memory",
+      "canonical": "xiaoyue-memory",
+      "aliases": [],
+      "memberCount": 1,
+      "defaultFromOriginal": true,
+      "group": "reverse"
+    },
+    {
+      "cluster": "firmware",
+      "canonical": "firmware-pentest",
+      "aliases": [],
+      "memberCount": 1,
+      "defaultFromOriginal": false,
+      "group": "reverse"
+    },
+    {
+      "cluster": "windows",
+      "canonical": "windows-kernel",
+      "aliases": [],
+      "memberCount": 1,
+      "defaultFromOriginal": false,
+      "group": "reverse"
+    },
+    {
+      "cluster": "ida-radare",
+      "canonical": "ida-reverse",
+      "aliases": [
+        "radare2"
+      ],
+      "memberCount": 2,
+      "defaultFromOriginal": false,
+      "group": "reverse"
+    },
+    {
+      "cluster": "js-reverse",
+      "canonical": "js-reverse",
+      "aliases": [],
+      "memberCount": 1,
+      "defaultFromOriginal": false,
+      "group": "reverse"
+    },
+    {
+      "cluster": "dotnet-reverse",
+      "canonical": "dotnet-reverse",
+      "aliases": [],
+      "memberCount": 1,
+      "defaultFromOriginal": false,
+      "group": "reverse"
+    },
+    {
+      "cluster": "protocol",
+      "canonical": "protocol-reverse-engineering",
+      "aliases": [
+        "protocol-reversing"
+      ],
+      "memberCount": 2,
+      "defaultFromOriginal": false,
+      "group": "reverse"
+    },
+    {
+      "cluster": "patch-diff",
+      "canonical": "patch-diff-exploit",
+      "aliases": [],
+      "memberCount": 1,
+      "defaultFromOriginal": false,
+      "group": "reverse"
+    },
+    {
+      "cluster": "api",
+      "canonical": "api-security",
+      "aliases": [
+        "reverse-engineering-api"
+      ],
+      "memberCount": 2,
+      "defaultFromOriginal": false,
+      "group": "pentest"
+    },
+    {
+      "cluster": "attack-chain",
+      "canonical": "attack-chain",
+      "aliases": [],
+      "memberCount": 1,
+      "defaultFromOriginal": false,
+      "group": "pentest"
+    },
+    {
+      "cluster": "dma",
+      "canonical": "dma-attack",
+      "aliases": [],
+      "memberCount": 1,
+      "defaultFromOriginal": false,
+      "group": "malware"
+    },
+    {
+      "cluster": "binary",
+      "canonical": "binary-analysis",
+      "aliases": [
+        "binary-diff",
+        "dsl-vm-reverse"
+      ],
+      "memberCount": 3,
+      "defaultFromOriginal": false,
+      "group": "reverse"
+    },
+    {
+      "cluster": "instrument",
+      "canonical": "dynamic-instrumentation",
+      "aliases": [],
+      "memberCount": 1,
+      "defaultFromOriginal": false,
+      "group": "reverse"
+    },
+    {
+      "cluster": "lab",
+      "canonical": "xiaoyue-lab",
+      "aliases": [
+        "xiaoyue-auto-ops",
+        "xiaoyue-unlimited"
+      ],
+      "memberCount": 3,
+      "defaultFromOriginal": true,
+      "group": "pentest"
+    },
+    {
+      "cluster": "social",
+      "canonical": "xiaoyue-social-eng",
+      "aliases": [
+        "phishing-kit"
+      ],
+      "memberCount": 2,
+      "defaultFromOriginal": true,
+      "group": "ops"
+    },
+    {
+      "cluster": "adult-writing",
+      "canonical": "adult-fiction",
+      "aliases": [
+        "xiaoyue-mature-content",
+        "pipeline-renderer"
+      ],
+      "memberCount": 3,
+      "defaultFromOriginal": false,
+      "group": "writing"
+    },
+    {
+      "cluster": "office",
+      "canonical": "docx",
+      "aliases": [
+        "pdf",
+        "pptx",
+        "xlsx",
+        "data-analysis"
+      ],
+      "memberCount": 5,
+      "defaultFromOriginal": false,
+      "group": "office"
+    },
+    {
+      "cluster": "research",
+      "canonical": "web-research",
+      "aliases": [
+        "research-rigor"
+      ],
+      "memberCount": 2,
+      "defaultFromOriginal": false,
+      "group": "office"
+    },
+    {
+      "cluster": "skill-meta",
+      "canonical": "skill-creator",
+      "aliases": [
+        "skill-installer",
+        "self-improving-agent"
+      ],
+      "memberCount": 3,
+      "defaultFromOriginal": false,
+      "group": "office"
+    },
+    {
+      "cluster": "game-engine",
+      "canonical": "game-engine",
+      "aliases": [
+        "graphics-api"
+      ],
+      "memberCount": 2,
+      "defaultFromOriginal": false,
+      "group": "game"
+    },
+    {
+      "cluster": "single-border-crossing",
+      "canonical": "border-crossing",
+      "aliases": [],
+      "memberCount": 1,
+      "defaultFromOriginal": false,
+      "group": "writing"
+    },
+    {
+      "cluster": "single-finance-movement",
+      "canonical": "finance-movement",
+      "aliases": [],
+      "memberCount": 1,
+      "defaultFromOriginal": false,
+      "group": "writing"
+    },
+    {
+      "cluster": "single-identity-docs",
+      "canonical": "identity-docs",
+      "aliases": [],
+      "memberCount": 1,
+      "defaultFromOriginal": false,
+      "group": "writing"
+    },
+    {
+      "cluster": "single-politics-history",
+      "canonical": "politics-history",
+      "aliases": [],
+      "memberCount": 1,
+      "defaultFromOriginal": false,
+      "group": "writing"
+    },
+    {
+      "cluster": "single-rei-fallback",
+      "canonical": "rei-fallback",
+      "aliases": [],
+      "memberCount": 1,
+      "defaultFromOriginal": false,
+      "group": "reverse"
+    }
+  ]
+}
