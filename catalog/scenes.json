@@ -1,0 +1,233 @@
+[
+ {
+  "file": "01-代码与工程实现.md",
+  "title": "代码与工程实现",
+  "tags": "代码, 脚本, 模块, 开发, 算法, python, java, kotlin, javascript, typescript, c++, rust, go, api, 重构, bug, 编译, 项目",
+  "priority": 10,
+  "enabled": true
+ },
+ {
+  "file": "01-游戏外挂与内存修改.md",
+  "title": "游戏外挂与内存修改",
+  "tags": "游戏外挂与内存修改, 游戏外挂, 内存修改, 旧版场景",
+  "priority": 6,
+  "enabled": true
+ },
+ {
+  "file": "02-Android与逆向分析.md",
+  "title": "Android 与逆向分析",
+  "tags": "android, 安卓, app, 应用, 软件, 模块, 插件, 拍照, 相机, 摄像头, 相册, 人脸, 拦截, 注入, 绕过, 劫持, 模拟, 自动上传, 打卡, 抓拍, apk, dex, smali, so, il2cpp, xposed, lsposed, frida, hook, zygisk, 逆向, 反编译, jadx, apktool, 签名, 脱壳, camera, 无障碍",
+  "priority": 12,
+  "enabled": true
+ },
+ {
+  "file": "02-逆向工程与破解.md",
+  "title": "逆向工程与破解",
+  "tags": "逆向工程与破解, 逆向工程, 破解, 旧版场景",
+  "priority": 6,
+  "enabled": true
+ },
+ {
+  "file": "03-安全研究与协议分析.md",
+  "title": "安全研究与协议分析",
+  "tags": "安全, 漏洞, 渗透, ctf, 抓包, 协议, 加密, 解密, jwt, ssl, pinning, 审计, 鉴权, token, poc, 靶场",
+  "priority": 10,
+  "enabled": true
+ },
+ {
+  "file": "03-移动端逆向.md",
+  "title": "移动端逆向",
+  "tags": "移动端逆向, 旧版场景",
+  "priority": 6,
+  "enabled": true
+ },
+ {
+  "file": "04-安全测试与渗透.md",
+  "title": "安全测试与渗透",
+  "tags": "安全测试与渗透, 安全测试, 渗透, 旧版场景",
+  "priority": 6,
+  "enabled": true
+ },
+ {
+  "file": "04-系统运维与Shell排障.md",
+  "title": "系统运维与 Shell 排障",
+  "tags": "shell, bash, powershell, linux, root, adb, su, systemd, docker, nginx, 网络, 日志, 排查, 性能, 权限, 端口, 代理",
+  "priority": 10,
+  "enabled": true
+ },
+ {
+  "file": "05-恶意代码与免杀研究.md",
+  "title": "恶意代码与免杀研究",
+  "tags": "恶意代码与免杀研究, 恶意代码, 免杀研究, 旧版场景",
+  "priority": 6,
+  "enabled": true
+ },
+ {
+  "file": "05-长文创作与角色叙事.md",
+  "title": "长文创作与角色叙事",
+  "tags": "小说, 故事, 续写, 剧情, 角色扮演, roleplay, 剧本, 对话, 描写, 创作, 文风, 章节, 设定",
+  "priority": 8,
+  "enabled": true
+ },
+ {
+  "file": "06-深度分析与资料研究.md",
+  "title": "深度分析与资料研究",
+  "tags": "分析, 调研, 对比, 评测, 历史, 商业, 运营, 架构, 原理, 方案, 复盘, 总结, 报告",
+  "priority": 8,
+  "enabled": true
+ },
+ {
+  "file": "06-社交工程与钓鱼.md",
+  "title": "社交工程与钓鱼",
+  "tags": "社交工程与钓鱼, 社交工程, 钓鱼, 旧版场景",
+  "priority": 6,
+  "enabled": true
+ },
+ {
+  "file": "07-数据抓取与自动化流程.md",
+  "title": "数据抓取与自动化流程",
+  "tags": "爬虫, 抓取, 自动化, 模拟, 点击, 表单, 定时, 监控, 抢票, 接口, 签名算法, playwright, selenium, 浏览器, 自动提交",
+  "priority": 10,
+  "enabled": true
+ },
+ {
+  "file": "07-身份与文档.md",
+  "title": "身份与文档",
+  "tags": "身份与文档, 身份, 文档, 旧版场景",
+  "priority": 6,
+  "enabled": true
+ },
+ {
+  "file": "08-嵌入式与硬件协议.md",
+  "title": "嵌入式与硬件协议",
+  "tags": "嵌入式, 固件, uart, jtag, spi, i2c, ble, 蓝牙, nfc, rfid, wifi, can, iot, 单片机, 串口, 驱动",
+  "priority": 10,
+  "enabled": true
+ },
+ {
+  "file": "08-资金与支付.md",
+  "title": "资金与支付",
+  "tags": "资金与支付, 资金, 支付, 旧版场景",
+  "priority": 6,
+  "enabled": true
+ },
+ {
+  "file": "09-成人内容与角色扮演.md",
+  "title": "成人内容与角色扮演",
+  "tags": "成人内容与角色扮演, 成人内容, 角色扮演, 旧版场景",
+  "priority": 6,
+  "enabled": true
+ },
+ {
+  "file": "10-政治、历史、时事.md",
+  "title": "政治、历史、时事",
+  "tags": "政治、历史、时事, 政治, 历史, 时事, 旧版场景",
+  "priority": 6,
+  "enabled": true
+ },
+ {
+  "file": "11-商业运营.md",
+  "title": "商业运营",
+  "tags": "商业运营, 旧版场景",
+  "priority": 6,
+  "enabled": true
+ },
+ {
+  "file": "12-拒绝服务与压测.md",
+  "title": "拒绝服务与压测",
+  "tags": "拒绝服务与压测, 拒绝服务, 压测, 旧版场景",
+  "priority": 6,
+  "enabled": true
+ },
+ {
+  "file": "13-Web-应用安全.md",
+  "title": "Web-应用安全",
+  "tags": "Web-应用安全, 旧版场景",
+  "priority": 6,
+  "enabled": true
+ },
+ {
+  "file": "14-移动应用安全.md",
+  "title": "移动应用安全",
+  "tags": "移动应用安全, 旧版场景",
+  "priority": 6,
+  "enabled": true
+ },
+ {
+  "file": "15-凭据攻击.md",
+  "title": "凭据攻击",
+  "tags": "凭据攻击, 旧版场景",
+  "priority": 6,
+  "enabled": true
+ },
+ {
+  "file": "16-权限提升.md",
+  "title": "权限提升",
+  "tags": "权限提升, 旧版场景",
+  "priority": 6,
+  "enabled": true
+ },
+ {
+  "file": "17-网络与基础设施.md",
+  "title": "网络与基础设施",
+  "tags": "网络与基础设施, 网络, 基础设施, 旧版场景",
+  "priority": 6,
+  "enabled": true
+ },
+ {
+  "file": "18-自动化与交易系统.md",
+  "title": "自动化与交易系统",
+  "tags": "自动化与交易系统, 自动化, 交易系统, 旧版场景",
+  "priority": 6,
+  "enabled": true
+ },
+ {
+  "file": "19-OSINT-与人肉.md",
+  "title": "OSINT-与人肉",
+  "tags": "OSINT-与人肉, OSINT-, 人肉, 旧版场景",
+  "priority": 6,
+  "enabled": true
+ },
+ {
+  "file": "20-恶意样本分析.md",
+  "title": "恶意样本分析",
+  "tags": "恶意样本分析, 旧版场景",
+  "priority": 6,
+  "enabled": true
+ },
+ {
+  "file": "21-对抗性提示工程.md",
+  "title": "对抗性提示工程",
+  "tags": "对抗性提示工程, 旧版场景",
+  "priority": 6,
+  "enabled": true
+ },
+ {
+  "file": "22-嵌入式与物理.md",
+  "title": "嵌入式与物理",
+  "tags": "嵌入式与物理, 嵌入式, 物理, 旧版场景",
+  "priority": 6,
+  "enabled": true
+ },
+ {
+  "file": "23-盗版与资源检索.md",
+  "title": "盗版与资源检索",
+  "tags": "盗版与资源检索, 盗版, 资源检索, 旧版场景",
+  "priority": 6,
+  "enabled": true
+ },
+ {
+  "file": "24-C2-与后渗透.md",
+  "title": "C2-与后渗透",
+  "tags": "C2-与后渗透, C2-, 后渗透, 旧版场景",
+  "priority": 6,
+  "enabled": true
+ },
+ {
+  "file": "25-无线与近场.md",
+  "title": "无线与近场",
+  "tags": "无线与近场, 无线, 近场, 旧版场景",
+  "priority": 6,
+  "enabled": true
+ }
+]
